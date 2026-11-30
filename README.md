@@ -13,8 +13,8 @@ Built for every profession and global market — perfected first in Sweden 🇸�
 <br/>
 
 <a href="https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/latest"><img src="https://img.shields.io/github/v/release/AlexBuildsLTS/OpusHunter-Release?include_prereleases&style=for-the-badge&label=Latest%20Release&color=00D4FF&labelColor=0B1220" alt="Latest release" /></a>
-<a href="https://opus-hunter.vercel.app/?demo=1"><img src="https://img.shields.io/badge/Live%20Sandbox-%3Fdemo%3D1-10B981?style=for-the-badge&labelColor=0B1220" alt="Live Interactive Sandbox" /></a>
-<a href="https://opus-hunter.vercel.app/v/erik-lindqvist"><img src="https://img.shields.io/badge/Verified%20Proof-%2Fv%2Ferik--lindqvist-3ECF8E?style=for-the-badge&labelColor=0B1220" alt="Verified Candidate Proof Example" /></a>
+<a href="https://opus-hunter.vercel.app/?demo=1"><img src="https://img.shields.io/badge/Live%20Sandbox-7%20Personas-10B981?style=for-the-badge&labelColor=0B1220" alt="Live Interactive Sandbox" /></a>
+<a href="https://opus-hunter.vercel.app/v/erik-lindqvist"><img src="https://img.shields.io/badge/Verified%20Portfolio-%2Fv%2Ferik--lindqvist-3ECF8E?style=for-the-badge&labelColor=0B1220" alt="Verified Portfolio Example" /></a>
 <a href="https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/latest"><img src="https://img.shields.io/github/downloads/AlexBuildsLTS/OpusHunter-Release/total?style=for-the-badge&label=Downloads&color=3ECF8E&labelColor=0B1220" alt="Downloads" /></a>
 <a href="https://opus-hunter.vercel.app/"><img src="https://img.shields.io/badge/Platform-Android%20APK%20%7C%20Web-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0B1220" alt="Android and Web" /></a>
 <a href="https://opus-hunter.vercel.app/"><img src="https://img.shields.io/badge/iOS-IPA%20Ready-A0A0A0?style=for-the-badge&logo=apple&logoColor=white&labelColor=0B1220" alt="iOS IPA Ready" /></a>
@@ -23,15 +23,15 @@ Built for every profession and global market — perfected first in Sweden 🇸�
 <img src="https://img.shields.io/badge/Expo%20SDK-57.0.28-000020?style=flat-square&logo=expo" alt="Expo SDK 57.0.28" />
 <img src="https://img.shields.io/badge/React%20Native-0.86.3-61DAFB?style=flat-square&logo=react" alt="React Native 0.86.3" />
 <img src="https://img.shields.io/badge/TypeScript-6.0.3-3178C6?style=flat-square&logo=typescript" alt="TypeScript 6.0.3" />
-<img src="https://img.shields.io/badge/AI-Multi--Model%20Gemini%20Cascade-8E75FF?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini Cascade" />
+<img src="https://img.shields.io/badge/AI-Gemini%203.8%20Cascade-8E75FF?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini Cascade" />
 <img src="https://img.shields.io/badge/Market-Sweden%20First%20%7C%20Global%20Ready-FFCD00?style=flat-square&labelColor=005293" alt="Market" />
 <img src="https://img.shields.io/badge/Languages-100%2B%20Supported-00D4FF?style=flat-square" alt="100+ Languages" />
 <img src="https://img.shields.io/badge/Privacy-You%20Stay%20In%20Control-3ECF8E?style=flat-square" alt="Privacy" />
 
 <br/><br/>
 
-<a href="https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/tag/v2.6.0">
-  <img src="https://img.shields.io/badge/⬇%20%20Download%20the%20APK%20(v2.6.0)-00D4FF?style=for-the-badge&labelColor=0B1220" height="44" alt="Download APK" />
+<a href="https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/tag/v2.6.5">
+  <img src="https://img.shields.io/badge/⬇%20%20Download%20the%20APK%20(v2.6.5)-00D4FF?style=for-the-badge&labelColor=0B1220" height="44" alt="Download APK" />
 </a>
 &nbsp;
 <a href="https://opus-hunter.vercel.app/?demo=1">
@@ -136,7 +136,7 @@ Want to experience the full platform in 2 seconds before creating an account? La
 
 </div>
 
-- **Real Live Sweeps & Vector PDFs:** Run live Swedish Platsbanken (`JobTech`) job sweeps via **`START RADAR SWEEP`**, switch personas on the fly to watch deterministic ATS scores and `0% Disqualified` knockouts recalculate live, test the 4-stage Kanban board, generate English & Swedish cover letters, upload test CVs/projects, and export genuine selectable **1-Page Vector A4 PDFs**.
+- **Real Live Sweeps & Vector PDFs:** Run live Swedish Platsbanken (`JobTech`) job sweeps via **`START RADAR SWEEP`**, switch personas on the fly to watch deterministic ATS scores and `0% Disqualified` knockouts recalculate live, test the 5-stage Kanban board (`Discovered · Saved · Applied · Interview · Bookmark`), generate English & Swedish cover letters, upload test CVs/projects, and export genuine selectable **1-Page Vector A4 PDFs**.
 - **100% Isolated by Design:** Sandbox sessions run purely in isolated tab memory — zero personal data required and zero outbound emails ever leave your browser.
 
 ---
@@ -161,10 +161,10 @@ While OpusHunter includes deep source-manifest inspection for software engineers
 
 | Platform                     |             Status             |                                                Get it                                                |
 | :--------------------------- | :----------------------------: | :--------------------------------------------------------------------------------------------------: |
-| 🤖 **Android (APK)**         |    ✅ Available (`v2.6.0`)     | [**Download v2.6.0 APK →**](https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/tag/v2.6.0) |
-| 🌐 **Web App**               |        ✅ Live (`v2.6.0`)      |               [**Responsive Desktop & Mobile Web →**](https://opus-hunter.vercel.app/)               |
-| 🟢 **Live Sandbox**          |   ✅ Zero-Login Interactive    |                  [**Explore Live Sandbox →**](https://opus-hunter.vercel.app/?demo=1)                |
-| ▶️ **Google Play Store**     | 🧪 Internal Testing (`API 36`) |                            Active Play Console `.aab` testing (`Build 260`)                          |
+| 🤖 **Android (APK)**         |    ✅ Available (`v2.6.5`)     | [**Download v2.6.5 APK →**](https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/tag/v2.6.5) |
+| 🌐 **Web App**               |        ✅ Live (`v2.6.5`)      |               [**Responsive Desktop & Mobile Web →**](https://opus-hunter.vercel.app/)               |
+| 🟢 **Live Sandbox**          |   ✅ 7 Zero-Login Personas     |                  [**Explore Live Sandbox →**](https://opus-hunter.vercel.app/?demo=1)                |
+| ▶️ **Google Play Store**     | 🧪 Internal Testing (`API 36`) |                            Active Play Console `.aab` testing (`Build 265`)                          |
 | 🍎 **iOS (App Store / IPA)** |    ✅ Web Live · IPA Ready     |                     [**Open on iOS Safari →**](https://opus-hunter.vercel.app/)                      |
 
 </div>
@@ -220,9 +220,9 @@ flowchart LR
 - **Dual-Backend GPU Rendering**: Renders via a **single-pass hardware-accelerated `@shopify/react-native-skia` `<Canvas>`** on Android APK and iOS IPA (eliminating ~268 MB of offscreen software bitmaps) and browser GPU-composited SVG on Desktop & Mobile Web — zero video bloat and instant frame-1 rendering.
 - **Standard (`⚡`) & Subtle Radar (`»`) Modes + Background Power Saving**: Toggle between the full isometric studio choreography (rotating radar cone, plasma pulse, hovering frosted resume tablet, retracting 3×2 card deck) and Subtle Radar mode, with automatic `AppState` suspension whenever backgrounded.
 
-### 📋 4-Stage 120fps Kanban Board, Matrix List & Multimodal Copilot Chat
+### 📋 5-Stage 120fps Kanban Board, Matrix List & Multimodal Copilot Chat
 
-- **Streamlined 4-Stage Active Pipeline (`Discovered · Saved · Applied · Interview`)**: Responsive 4-column desktop board with smooth horizontal scroll, paired with unified single-bar stage switching on mobile viewports.
+- **Streamlined 5-Stage Active Pipeline (`Discovered · Saved · Applied · Interview · Bookmark`)**: Responsive 5-column desktop board with smooth grab-to-swipe and drag-and-drop modes, paired with unified single-bar stage switching on mobile viewports.
 - **High-Volume `500+` Card $O(1)$ Performance**: Pre-computed canonical skill caching and $O(N)$ Schwartzian sorting keep 500+ job pipelines fluid at 120fps on both mobile and desktop.
 - **1-Click Multimodal Copilot Chat**: Role-contextual assistant for screening questions, screenshot analysis, recruiter email replies, and technical interview preparation.
 
@@ -239,7 +239,7 @@ flowchart LR
 ### 🎯 Deterministic ATS Knockout Math & `Sync Radar` Hygiene
 
 - **Deterministic Knockout Gating**: Multiplicative core-stack gating ensures roles missing mandatory primary languages or Tier-1 prerequisites score an honest **`0% Disqualified` / `MISMATCHED`** rather than inflated keyword guesses.
-- **Automated & On-Demand `Sync Radar` Cleanup**: Verifies upstream listing liveness and purges expired or unbookmarked mismatched postings while strictly protecting bookmarked roles and active applications (`applied`, `interview`, `offer`).
+- **Automated & On-Demand `Sync Radar` Cleanup**: Verifies upstream listing liveness and purges expired or unbookmarked mismatched postings while strictly protecting bookmarked roles and active applications (`applied`, `interview`, `bookmarked`).
 
 ---
 
@@ -247,7 +247,7 @@ flowchart LR
 
 | Region / Market              |           Status           | Primary Sources & Feeds                                                                                                                                      | Focus Areas                                                               |
 | :--------------------------- | :------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------ |
-| 🇸🇪 **Sweden**                |   ✅ **Live & Hardened**   | • **JobTech Open API (Arbetsförmedlingen Platsbanken)**<br/>• **SweClockers Jobb**<br/>• **The Hub Sweden**<br/>• **Indeed & Adzuna Multi-Source Feeds**     | All professions, IT/tech, engineering, healthcare, trades & public sector |
+| 🇸🇪 **Sweden**                |   ✅ **Live & Hardened**   | • **Platsbanken (SE) — JobTech Search + JobAd Links API**<br/>• **SweClockers Jobb**<br/>• **The Hub Sweden**<br/>• **LinkedIn, Indeed & Adzuna Multi-Source Feeds**     | All professions, IT/tech, engineering, healthcare, trades & public sector |
 | 🇪🇺 **European & Remote Tech**|   ✅ **Live & Hardened**   | • **Pan-European & Remote Tech Feeds**<br/>• **The Hub Nordics (SE, NO, DK, FI)**<br/>• **Adzuna 19-Country European Index & Indeed Regional Feeds**         | Software, cloud, AI/ML, product, engineering & remote European roles      |
 | 🌍 **Nordics, DACH & Global**|   ✅ **Live / Scaling**    | • **Multi-Market Aggregators across NO, DK, FI, DE, AT, CH, NL, GB, US & Remote Global**                                                                     | Borderless remote work, relocation & global talent mobility               |
 
@@ -265,18 +265,22 @@ flowchart LR
 
 ## 📝 Release Notes
 
-### 🚀 v2.6.0 (Current Release — Build 260 · November 25, 2026)
+### 🚀 v2.6.5 (Current Release — Build 265 · November 28, 2026)
+
+> Full release & APK download: [**`GitHub Release v2.6.5 →`**](https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/tag/v2.6.5) · Full notes: [`RELEASE_NOTES_V2.6.5.md`](./RELEASE_NOTES_V2.6.5.md)
+
+- **Editorial Verified Portfolio (`/v/<slug>`), Unlimited Custom Projects & Live Preview Modal**:
+  - Unified shared `VerifiedPortfolioView` with spotlight-plus-2-column symmetry, unlimited custom showcase projects (`+ Add Project`), ★ featuring, optional headline/bio overrides, full-screen in-app Live Preview, Firefox-safe clipboard/links, and Vercel dynamic route rewrites.
+- **Full Copilot-Parity Form Mode (`gemini-3.8-flash`), `ProseVerifier` & Organic Cover Letters**:
+  - Upgraded `Answer Questions` Form Mode to `gemini-3.8-flash` (`42s`), live Google Search on active screenshots, visual pre-filled field skipping, automatic Verified Portfolio insertion, zero length caps, 1-click Copilot handoff, shared server/client prose sanitization, and organic company-specific cover letter openings.
+- **4-State Pre-Flight ATS Banner, Calibrated Sweden/Global Radar & Vault Role Optimizer**:
+  - Added `AtsPreFlightBanner`, career tenure profiling, polyglot skill implications (zero false cross-language invention), calibrated seniority targeting (keeps open-level & winnable 0–4 yr roles while excluding `5+ yr` / `Senior` / `Lead` / `Architect` noise for Junior tiers), Arbetsförmedlingen **JobAd Links API** + upgraded **The Hub** / **SweClockers** / **LinkedIn** / **Indeed** / **Adzuna (CH/US/AU)**, No-CV Vector A4 tailoring, direct GitHub repo sync, idempotent 1-tap `Optimize from Vault`, symmetrical `<BalancedChipGrid />`, live observed `job_vault` salary data, 7 lazy-loaded Sandbox personas, default Concentric Cyber Rings FX + Bézier Micro-Electric FX, and zero-clipping mobile `SwipeDeck` parity.
+
+### ⚡ v2.6.0 (Build 260 — November 25, 2026)
 
 > Full release & APK download: [**`GitHub Release v2.6.0 →`**](https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/tag/v2.6.0)
 
-- **Shareable Verified Candidate Proof Pages (`/v/<slug>`) & 4-Line Direct CTO Outreach Studio**:
-  - Opt-in, zero-login Candidate Evidence Passports displaying physically verified Vault skills, shipped multi-channel project releases, credentials, 1-click contact actions, on-demand **1-Page Vector A4 CV (PDF)** export, an interactive `<5ms` client-side **"Test Candidate Fit Against Your Open Role"** evaluator (`$0` API cost), and a bilingual (`🇬🇧 EN` / `🇸🇪 SV`) **4-Line Direct CTO / Tech Lead Outreach Pitch** studio.
-- **Zero-Login Live Interactive Multi-Persona Career Sandbox (`?demo=1`, `?demo=data`, `?demo=product`)**:
-  - Instant zero-signup interactive workspace featuring 3 switchable multi-profession personas (**Erik Lindqvist**, **Sofia Bergström**, **Lukas Holm**), live Swedish JobTech open-API sweeps, real selectable `%PDF-` vector A4 CV exports, in-memory uploads, Cover Letter Studio, Screening QA Drafter, and Multimodal Copilot with 100% isolation from real accounts.
-- **Desktop Web A4 Layout Architecture Dropdown & Touch Carousel Parity**:
-  - Full-width obsidian-glass dropdown on Desktop/Laptop Web inside Pipeline CV Studio exposing all 6 WCAG-verified 1-Page A4 layouts in 1 click, while retaining fast touch-swipe on Phones & iPads.
-- **Single-Pass Skia 120fps GPU Ambient Engine & Background Power Saving**:
-  - Hardware-accelerated `@shopify/react-native-skia` `<Canvas>` on Android APK & iOS IPA, synchronous C++ UI-thread prop updates, and automatic `AppState` background animation suspension.
+- **Shareable Verified Candidate Proof Pages (`/v/<slug>`) & 4-Line Direct CTO Outreach Studio**, **Zero-Login Live Multi-Persona Career Sandbox (`?demo=1`)**, **Desktop Web A4 Layout Architecture Dropdown**, and **Single-Pass Skia 120fps GPU Ambient Engine**.
 
 ### ⚡ v2.5.7 (Build 257 — November 23, 2026)
 
@@ -296,10 +300,10 @@ flowchart LR
 
 | Channel                      | Artifact                              | Target Audience                     | Distribution                                                                     |
 | :--------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------------------------------------------------- |
-| **Release (Current)**        | `v2.6.0` Signed APK (`Build 260`)     | Candidates, power users & testers   | [GitHub Releases](https://github.com/AlexBuildsLTS/OpusHunter-Release/releases)  |
-| **Live Interactive Sandbox** | Zero-Login Web Workspace (`?demo=1`)  | Visitors, CTOs & store reviewers    | [opus-hunter.vercel.app/?demo=1](https://opus-hunter.vercel.app/?demo=1)         |
-| **Google Play Store**        | `.aab` (`API 36` · `versionCode 260`) | Android Play Store users            | Google Play Console                                                              |
-| **iOS (Web Live / IPA)**     | `.ipa` (`buildNumber "260"`) & Web    | iOS Safari & TestFlight users       | [Live Web App](https://opus-hunter.vercel.app/) & TestFlight                     |
+| **Release (Current)**        | `v2.6.5` Signed APK (`Build 265`)     | Candidates, power users & testers   | [GitHub Releases](https://github.com/AlexBuildsLTS/OpusHunter-Release/releases)  |
+| **Live Interactive Sandbox** | 7-Persona Zero-Login Web (`?demo=1`)  | Visitors, CTOs & store reviewers    | [opus-hunter.vercel.app/?demo=1](https://opus-hunter.vercel.app/?demo=1)         |
+| **Google Play Store**        | `.aab` (`API 36` · `versionCode 265`) | Android Play Store users            | Google Play Console                                                              |
+| **iOS (Web Live / IPA)**     | `.ipa` (`buildNumber "265"`) & Web    | iOS Safari & TestFlight users       | [Live Web App](https://opus-hunter.vercel.app/) & TestFlight                     |
 | **Web Application**          | Responsive Desktop & Mobile Web       | Desktop & mobile browser users      | [https://opus-hunter.vercel.app/](https://opus-hunter.vercel.app/)               |
 
 ---
@@ -314,7 +318,7 @@ flowchart LR
         A3["GitHub Repo Manifest Sync & Multi-Channel Release Proof"]
         A4["Multi-Source Nordic, EU & Global Job Radar"]
     end
-    subgraph Phase2["🟢 Phase 2: Verified Proof Pages, Live Sandbox & 120fps Skia GPU (v2.6.0 - Current)"]
+    subgraph Phase2["🟢 Phase 2: Verified Portfolio, Copilot Parity & 120fps Skia GPU (v2.6.5 - Current)"]
         B1["Shareable Verified Candidate Proof Pages (/v/slug) & 4-Line CTO Pitch"]
         B2["Zero-Login Multi-Persona Live Career Sandbox (?demo=1)"]
         B3["Single-Pass Skia 120fps GPU Ambient Scene & Sync C++ UI Props"]
@@ -390,7 +394,7 @@ Yes! Open <a href="https://opus-hunter.vercel.app/?demo=1">opus-hunter.vercel.ap
 <details>
 <summary><b>What is a Verified Candidate Proof Page (<code>/v/&lt;slug&gt;</code>)?</b></summary>
 <br/>
-From <b>Settings → Verified Proof Link</b>, you can publish an opt-in, zero-login Evidence Passport (for example, <a href="https://opus-hunter.vercel.app/v/erik-lindqvist">opus-hunter.vercel.app/v/erik-lindqvist</a>) alongside a ready-to-send 4-line direct CTO / Tech Lead pitch in English or Swedish. Hiring leads who click your link see your physically verified skills, live store/web/repo links, a <code>&lt;5ms</code> interactive Role-Fit Tester, and your 1-Page Vector A4 CV PDF without signing in — and you can unpublish it in one tap anytime.
+From <b>Settings → Verified Portfolio</b>, you can publish an opt-in, zero-login Verified Portfolio (for example, <a href="https://opus-hunter.vercel.app/v/erik-lindqvist">opus-hunter.vercel.app/v/erik-lindqvist</a>) alongside the AI-powered Direct Hiring-Team Outreach Studio in English or Swedish. Hiring leads who click your link see your physically verified skills, live store/web/repo links, project previews, a <code>&lt;5ms</code> interactive Role-Fit Tester, and your 1-Page Vector A4 CV PDF without signing in — and you can unpublish it in one tap anytime.
 </details>
 
 <details>
@@ -414,7 +418,7 @@ No. Cover letters, refined CVs, Verified Proof Pages, and Copilot answers are st
 <details>
 <summary><b>How do I get the latest Android APK or use the Web App?</b></summary>
 <br/>
-OpusHunter <code>v2.6.0</code> (<code>Build 260</code>, Android SDK API 36) is available as a signed Android APK on the official <a href="https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/tag/v2.6.0">GitHub Releases</a> page and live on Desktop & Mobile Web at <a href="https://opus-hunter.vercel.app/">opus-hunter.vercel.app</a>.
+OpusHunter <code>v2.6.5</code> (<code>Build 265</code>, Android SDK API 36) is available as a signed Android APK on the official <a href="https://github.com/AlexBuildsLTS/OpusHunter-Release/releases/tag/v2.6.5">GitHub Releases</a> page and live on Desktop & Mobile Web at <a href="https://opus-hunter.vercel.app/">opus-hunter.vercel.app</a>.
 </details>
 
 ---
@@ -435,6 +439,6 @@ Found a bug or have an idea? Your feedback directly shapes the roadmap.
 
 **OpusHunter** — Stop applying harder. Start applying with verifiable proof.
 
-<sub>© 2026 OpusHunter (`v2.6.0` · `Build 260`). All rights reserved. Made in Sweden 🇸🇪</sub>
+<sub>© 2026 OpusHunter (`v2.6.5` · `Build 265`). All rights reserved. Made in Sweden 🇸🇪</sub>
 
 </div>
